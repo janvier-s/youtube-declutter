@@ -1,4 +1,4 @@
-# YouTube User JS & CSS
+# YouTube Declutter
 
 A personal YouTube cleanup and layout rule for the
 [User JavaScript and CSS](https://chromewebstore.google.com/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld)
