@@ -1,0 +1,489 @@
+/* Hidden elements */
+ytd-masthead.shell.dark,
+ytd-masthead.shell.theater,
+#guide-skeleton,
+#home-page-skeleton,
+ytd-guide-section-renderer #items > ytd-guide-entry-renderer,
+ytd-guide-downloads-entry-renderer,
+ytd-guide-collapsible-entry-renderer,
+.ytd-topbar-menu-button-renderer #button.ytd-topbar-menu-button-renderer,
+#country-code.ytd-topbar-logo-renderer,
+#guide-renderer #footer,
+ytd-topbar-menu-button-renderer #button.ytd-topbar-menu-button-renderer,
+.yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--text,
+.grid-disabled ytd-feed-filter-chip-bar-renderer #chips-wrapper,
+.ytp-exp-ppp-update .ytp-paid-content-overlay-link,
+ytd-rich-grid-renderer #header,
+#always-shown,
+div#sponsor-button,
+#flexible-item-buttons .style-scope.ytd-menu-renderer:not(:last-child),
+#top-level-buttons-computed ytd-button-renderer,
+plasmo-csui#merlinExt-youtubeSummaryBtn,
+#info .yt-simple-endpoint,
+#show-hide-button,
+.ytd-info-panel-container-renderer,
+.summarize-btn:before,
+#masthead-ad,
+.ytd-ad-slot-renderer,
+.ytd-merch-shelf-renderer,
+#searchbar,
+#guide-spacer,
+#about-these-results,
+.ytContentMetadataViewModelLeadingIcon {
+  display: none;
+}
+
+/* Scrollbar hiding */
+html {
+  scrollbar-width: none;
+}
+
+body {
+  -ms-overflow-style: none;
+}
+
+body::-webkit-scrollbar,
+body::-webkit-scrollbar-button {
+  display: none;
+}
+
+/* Fade-in animations (hidden only when JS adds .yts-enhanced) */
+html.yts-enhanced #home-page-skeleton,
+html.yts-enhanced .yt-core-image--fill-parent-width,
+html.yts-enhanced #details.ytd-rich-grid-media,
+html.yts-enhanced .thumbnail-overlay-badge-shape.ytd-thumbnail-overlay-time-status-renderer,
+html.yts-enhanced ytd-thumbnail.ytd-rich-grid-media:before {
+  opacity: 0;
+  transition: opacity 0.2s ease-in;
+}
+
+#home-page-skeleton.yts-visible,
+.yt-core-image--fill-parent-width.yts-visible,
+#details.ytd-rich-grid-media.yts-visible,
+.thumbnail-overlay-badge-shape.ytd-thumbnail-overlay-time-status-renderer.yts-visible,
+ytd-thumbnail.ytd-rich-grid-media.yts-visible:before {
+  opacity: 1;
+}
+
+html.yts-enhanced #progress.ytd-thumbnail-overlay-resume-playback-renderer,
+html.yts-enhanced ytd-thumbnail-overlay-resume-playback-renderer {
+  opacity: 0;
+  transition: opacity 3s ease-in;
+}
+
+#progress.ytd-thumbnail-overlay-resume-playback-renderer.yts-visible {
+  opacity: 1;
+}
+
+ytd-thumbnail-overlay-resume-playback-renderer.yts-visible {
+  opacity: 0.9;
+}
+
+/* Player adjustments */
+#player.skeleton.theater {
+  margin: 0;
+  width: 100%;
+  height: 100vh;
+  max-height: 100vh;
+  min-height: 480px;
+}
+
+ytd-app:not([use-content-visibility]) #page-manager.ytd-app,
+ytd-watch-flexy[theater] #player-theater-container.ytd-watch-flexy {
+  margin-top: 0;
+}
+
+ytd-watch-flexy[full-bleed-player] #player-full-bleed-container.ytd-watch-flexy,
+ytd-watch-flexy[full-bleed-player] #full-bleed-container.ytd-watch-flexy {
+  height: 100vh;
+  max-height: 100vh;
+}
+
+ytd-watch-flexy[full-bleed-player][respect-aspect-ratio]:not([fullscreen]) #full-bleed-container.ytd-watch-flexy {
+  height: 100% !important;
+  z-index: 1;
+}
+
+#container.ytd-player {
+  background: black;
+}
+
+.html5-video-player .video-stream {
+  border-radius: 8px;
+  top: 5px;
+}
+
+/* Masthead */
+#masthead-container.ytd-app {
+  opacity: 0;
+  transition: opacity 0.7s ease-in;
+  z-index: 99999 !important;
+}
+
+#masthead-container.ytd-app:hover {
+  opacity: 1;
+  transition: opacity 0.157s linear;
+}
+
+#masthead #background,
+#masthead > #container {
+  height: 46px;
+}
+
+#end.ytd-masthead {
+  min-width: initial;
+}
+
+#frosted-glass.with-chipbar.ytd-app {
+  height: initial;
+}
+
+/* Sidebar/Guide */
+tp-yt-app-drawer[persistent],
+ytd-guide-renderer.ytd-app {
+  width: 72px;
+}
+
+tp-yt-app-drawer.ytd-app[persistent] {
+  height: 470px;
+}
+
+.guide-icon.ytd-guide-entry-renderer {
+  margin-right: 0;
+}
+
+ytd-app[guide-persistent-and-visible] ytd-page-manager.ytd-app {
+  margin-left: 72px;
+}
+
+ytd-guide-entry-renderer[guide-refresh] {
+  width: 48px;
+}
+
+tp-yt-paper-item.ytd-guide-entry-renderer {
+  min-width: 24px;
+}
+
+a.ytd-guide-entry-renderer,
+tp-yt-paper-item.ytd-guide-entry-renderer {
+  width: 130%;
+}
+
+#guide-section-title.ytd-guide-section-renderer {
+  color: #000000;
+}
+
+#sections.ytd-guide-renderer > *.ytd-guide-renderer:not(:last-child) {
+  border-bottom: none;
+}
+
+ytd-guide-collapsible-section-entry-renderer.style-scope.ytd-guide-section-renderer {
+  border-top: none;
+}
+
+#wrapper.tp-yt-app-header-layout > [slot=header] {
+  left: 0;
+}
+
+#sections.ytd-guide-renderer > .ytd-guide-renderer:first-child {
+  padding-left: 0;
+}
+
+/* Watch page layout */
+ytd-app {
+  background: #000000;
+}
+
+ytd-watch-flexy[flexy][is-two-columns_] #columns.ytd-watch-flexy {
+  width: 1320px;
+  background: black;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+ytd-watch-flexy[flexy] #secondary.ytd-watch-flexy {
+  width: 38.2%;
+}
+
+ytd-watch-flexy[theater] #secondary.ytd-watch-flexy,
+ytd-watch-flexy[fullscreen] #secondary.ytd-watch-flexy {
+  margin-top: 20px;
+  z-index: 0;
+}
+
+ytd-watch-metadata.ytd-watch-flexy {
+  margin-bottom: initial;
+}
+
+/* Video metadata */
+ytd-video-meta-block:not([rich-meta])[inline-badges] #metadata-line.ytd-video-meta-block {
+  overflow: initial;
+  -webkit-line-clamp: initial;
+  -webkit-box-orient: initial;
+  text-overflow: initial;
+  white-space: nowrap;
+}
+
+#video-title.ytd-compact-video-renderer {
+  overflow: initial;
+  max-height: initial;
+  -webkit-line-clamp: initial;
+  display: initial;
+  -webkit-box-orient: initial;
+  text-overflow: initial;
+  white-space: normal;
+}
+
+/* Thumbnails */
+#thumbnail-container.ytd-video-preview {
+  opacity: 0;
+}
+
+/* Progress bar overlay */
+ytd-thumbnail-overlay-resume-playback-renderer {
+  background-color: #171717;
+  opacity: 0.9;
+  height: 5%;
+}
+
+#progress.ytd-thumbnail-overlay-resume-playback-renderer {
+  height: 100%;
+  background: black;
+  position: relative;
+}
+
+#progress.ytd-thumbnail-overlay-resume-playback-renderer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 30px;
+  height: 100%;
+  background: linear-gradient(to left, rgb(223, 3, 3) 0%, rgba(255, 25, 25, 0) 40%);
+}
+
+/* Player controls */
+.ytp-spinner {
+  opacity: 0.3;
+}
+
+.ytp-autohide:not(.ytp-autohide-active) .ytp-gradient-top,
+.ytp-autohide:not(.ytp-autohide-active) .ytp-gradient-bottom {
+  bottom: 0;
+}
+
+.ytp-autohide .ytp-progress-bar {
+  bottom: -2px;
+}
+
+.ytp-cairo-refresh-signature-moments .ytp-play-progress {
+  background: linear-gradient(to right, #f03 80%, #f03 100%);
+}
+
+/* Chip cloud */
+yt-chip-cloud-renderer[darker-dark-theme] #left-arrow-button.yt-chip-cloud-renderer,
+yt-chip-cloud-renderer[darker-dark-theme] #right-arrow-button.yt-chip-cloud-renderer {
+  border-radius: 8px;
+}
+
+yt-chip-cloud-renderer[darker-dark-theme] #right-arrow-button.yt-chip-cloud-renderer {
+  background-color: #161616;
+  background: linear-gradient(90deg, rgb(16, 16, 16) 0%, rgb(24, 24, 24) 100%);
+}
+
+/* Playlists */
+ytd-browse[page-subtype=playlist][amsterdam] ytd-playlist-header-renderer.ytd-browse,
+ytd-playlist-header-renderer.style-scope.ytd-browse,
+ytd-browse[guide-persistent-and-visible] ytd-playlist-header-renderer.ytd-browse,
+ytd-browse[guide-persistent-and-visible] .page-header-sidebar.ytd-browse {
+  left: 60px !important;
+}
+
+/* Rich grid */
+ytd-rich-grid-renderer[mini-mode] #header {
+  margin-top: 55px;
+}
+
+ytd-post-renderer[uses-compact-lockup] #header.ytd-post-renderer,
+#header.ytd-rich-grid-renderer {
+  display: flex;
+}
+
+/* Search */
+ytd-search-header-renderer[has-chip-bar] {
+  margin-top: 35px;
+}
+
+.sbsb_c[dir=ltr],
+.sbsb_c {
+  padding: 0 !important;
+}
+
+body.searchbarshow {
+  margin-top: 0;
+}
+
+#filter-button {
+  position: relative;
+  top: 40px;
+  left: 100px;
+}
+
+/* Comments */
+#author-thumbnail.ytd-comment-view-model yt-img-shadow.ytd-comment-view-model {
+  width: 50px;
+  height: 50px;
+}
+
+/* Custom app elements */
+.ycs-app {
+  float: right;
+  width: 45%;
+  position: relative;
+  z-index: 1000;
+  top: 14px !important;
+  bottom: 128px;
+  border-radius: 8px;
+}
+
+#ycs_btn_likes {
+  color: #ff6b6b;
+}
+
+#summaryApp {
+  margin-top: 8px;
+}
+
+.text-gray-700 {
+  visibility: hidden;
+}
+
+.twfyt__video-playback-info__container {
+  padding: 0 0 2px 0;
+}
+
+.yt-spec-icon-badge-shape--style-overlay.yt-spec-icon-badge-shape--type-cart-refresh .yt-spec-icon-badge-shape__badge {
+  color: #ffffff;
+}
+
+/* Full-screen video adjustments */
+html.fFS0Hk2 ytd-watch-flexy video,
+html.fFS0Hk2 ytd-watch-flexy .webgl {
+  height: 100vh;
+  margin-top: 0;
+}
+
+html.fFqv video,
+html.fFqv .webgl,
+html.fFqv ytd-watch-flexy video,
+html.fFqv ytd-watch-flexy .webgl {
+  transform: translateX(-50%);
+  top: 0;
+  width: auto;
+  left: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 656px) {
+  #player.skeleton .player-api {
+    display: none;
+  }
+}
+@media screen and (max-width: 770px) {
+  #related {
+    display: none;
+  }
+}
+/*AdBlock fixer*/
+#error-screen.ytd-watch-flexy {
+  display: none;
+}
+
+ytd-watch-flexy[player-unavailable] #player-container-outer.ytd-watch-flexy,
+ytd-watch-flexy[player-unavailable] #player-container.ytd-watch-flexy,
+ytd-watch-flexy[player-unavailable] #cinematics-container.ytd-watch-flexy {
+  visibility: visible;
+}
+
+/* End Cards*/
+.ytp-fullscreen-grid-active.html5-video-player.ended-mode .ytp-fullscreen-grid-main-content {
+  background-color: rgba(0, 0, 0, 0.3882352941);
+}
+
+/*Reply line fix*/
+#body.ytd-comment-view-model {
+  z-index: 1;
+}
+
+ytd-comment-replies-renderer[comment-threading-enabled] {
+  margin-left: 7px;
+}
+
+.threadline.ytd-comment-view-model {
+  z-index: -1;
+}
+
+/*Live Chat emojis*/
+#message.yt-live-chat-text-message-renderer .emoji.yt-live-chat-text-message-renderer {
+  width: 30px;
+  height: initial;
+}
+
+/*Comment font size*/
+#content-text.ytd-comment-view-model {
+  font-size: 1.6rem;
+  line-height: 2.1rem;
+}
+
+/*Popular pill fix*/
+ytd-rich-grid-renderer[is-compact-grid],
+ytd-rich-grid-renderer[is-shorts-grid],
+ytd-rich-grid-renderer[is-slim-grid],
+ytd-rich-grid-renderer[margin-settings=NONE] {
+  margin-top: 60px;
+}
+
+/*Emoji Box*/
+#emojis.ytd-commentbox {
+  position: relative;
+}
+
+/*Channel video list*/
+ytd-two-column-browse-results-renderer {
+  margin-top: 40px;
+}
+
+/*Thumbnail time size*/
+.ytBadgeShapeTypography {
+  font-size: 1.5rem;
+}
+
+/* AI text*/
+.ytwMarkdownDivHostEnableDefaultStyling h1,
+.ytwMarkdownDivHostEnableDefaultStyling h2,
+.ytwMarkdownDivHostEnableDefaultStyling h3,
+.ytwMarkdownDivHostEnableDefaultStyling h4,
+.ytwMarkdownDivHostEnableDefaultStyling li,
+.ytwMarkdownDivHostEnableDefaultStyling p {
+  font-size: 1.6rem;
+}
+
+#playlist.ytd-watch-flexy,
+ytd-watch-flexy:not([squeezeback]) #inline-panels.ytd-watch-flexy ytd-engagement-panel-section-list-renderer.ytd-watch-flexy,
+ytd-watch-flexy:not([squeezeback]) #panels.ytd-watch-flexy ytd-engagement-panel-section-list-renderer.ytd-watch-flexy {
+  max-height: initial;
+}
+
+/* Reduced motion: keep content visible and skip fade transitions */
+@media (prefers-reduced-motion: reduce) {
+  html.yts-enhanced #home-page-skeleton,
+  html.yts-enhanced .yt-core-image--fill-parent-width,
+  html.yts-enhanced #details.ytd-rich-grid-media,
+  html.yts-enhanced .thumbnail-overlay-badge-shape.ytd-thumbnail-overlay-time-status-renderer,
+  html.yts-enhanced ytd-thumbnail.ytd-rich-grid-media:before,
+  html.yts-enhanced #progress.ytd-thumbnail-overlay-resume-playback-renderer,
+  html.yts-enhanced ytd-thumbnail-overlay-resume-playback-renderer {
+    opacity: 1 !important;
+    transition: none !important;
+  }
+}
