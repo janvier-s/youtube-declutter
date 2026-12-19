@@ -12,6 +12,17 @@ browser extension (also on [Firefox](https://addons.mozilla.org/firefox/addon/us
 - Adjusts the watch page layout, player, comments, live chat and playlist sizing.
 - Uses no external scripts or libraries.
 
+## Screenshots
+
+Captured at 1440×900 in dark theme from a logged-out session. The watch page uses
+theater mode (`T`).
+
+| Page | Before | After |
+| --- | --- | --- |
+| Home | ![Home before](screenshots/home-before.png) | ![Home after](screenshots/home-after.png) |
+| Search | ![Search before](screenshots/search-before.png) | ![Search after](screenshots/search-after.png) |
+| Watch (theater) | ![Watch before](screenshots/watch-before.png) | ![Watch after](screenshots/watch-after.png) |
+
 ## Install
 
 1. Install the **User JavaScript and CSS** extension.
