@@ -6,7 +6,7 @@ browser extension (also on [Firefox](https://addons.mozilla.org/firefox/addon/us
 
 ## What it does
 
-- Declutters YouTube: hides the top masthead until hovered, guide/sidebar extras,
+- Declutters YouTube: hides the top masthead search bar, profile icon, etc) until hovered, guide/sidebar extras,
   chips, ads/merch slots, and other distractions.
 - Fades thumbnails and metadata in as they enter the viewport.
 - Adjusts the watch page layout, player, comments, live chat and playlist sizing.
