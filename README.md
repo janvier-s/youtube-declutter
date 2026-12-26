@@ -7,7 +7,7 @@ browser extension (also on [Firefox](https://addons.mozilla.org/firefox/addon/us
 ## What it does
 
 - **Theater mode, full-window:** press `T` on a watch page to enter theater mode. The
-  player expands to fill the viewport while YouTube's chrome gets out of the way — the
+  player expands to fill the viewport while YouTube's chrome gets out of the way: the
   masthead only appears on hover, and the sidebar/metadata no longer steal space from
   the video. The theater view is built to make the most of every available pixel of
   window real estate.
@@ -58,9 +58,9 @@ Create a rule with URL pattern `https://www.youtube.com/*` and paste:
 
 ## Files
 
-- `youtube-user-js-css.json` — importable rule backup for the extension
-- `youtube.js` — fade-in and lazy reveal logic
-- `youtube.css` — styles
+- `youtube-user-js-css.json`: importable rule backup for the extension
+- `youtube.js`: fade-in and lazy reveal logic
+- `youtube.css`: styles
 
 ## Backups / undo
 
